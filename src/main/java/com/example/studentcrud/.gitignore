@@ -1,0 +1,17 @@
+target/
+*.log
+
+### IntelliJ ###
+.idea
+*.iml
+
+### VS Code ###
+.vscode/
+
+### STS ###
+.springBeans
+.classpath
+.project
+
+### OS ###
+.DS_Store
